@@ -10,6 +10,10 @@
 	path = nomologR
 	url = https://github.com/JUhalt/nomologR
 	branch = v1.0.1
+[submodule "qtpR"]
+	path = qtpR
+	url = https://github.com/JUhalt/qtpR
+	branch = *release
 [submodule "solomonR"]
 	path = solomonR
 	url = https://github.com/JUhalt/solomonR

@@ -10,5 +10,9 @@
   {
     "package": "nomologR",
     "releasetag": true
+  },
+  {
+    "package": "qtpR",
+    "releasetag": true
   }
 ]
