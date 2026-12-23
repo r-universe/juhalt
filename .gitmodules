@@ -13,7 +13,7 @@
 [submodule "qtpR"]
 	path = qtpR
 	url = https://github.com/JUhalt/qtpR
-	branch = v0.3.0
+	branch = v1.0.0
 [submodule "solomonR"]
 	path = solomonR
 	url = https://github.com/JUhalt/solomonR
